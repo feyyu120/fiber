@@ -3,8 +3,9 @@ module note
 go 1.26.3
 
 require (
-	github.com/go-playground/validator v9.31.0+incompatible
+	github.com/fasthttp/websocket v1.5.12
 	github.com/go-playground/validator/v10 v10.30.3
+	github.com/gofiber/contrib/v3/websocket v1.2.5
 	github.com/gofiber/fiber/v3 v3.5.0
 	github.com/golang-jwt/jwt/v5 v5.3.1
 	github.com/jackc/pgx/v5 v5.10.0
@@ -13,12 +14,9 @@ require (
 )
 
 require (
-	github.com/andybalholm/brotli v1.2.3 // indirect
-	github.com/fasthttp/websocket v1.5.12 // indirect
 	github.com/gabriel-vasile/mimetype v1.4.13 // indirect
 	github.com/go-playground/locales v0.14.1 // indirect
 	github.com/go-playground/universal-translator v0.18.1 // indirect
-	github.com/gofiber/contrib/v3/websocket v1.2.5 // indirect
 	github.com/gofiber/schema v1.8.5 // indirect
 	github.com/gofiber/utils/v2 v2.5.1 // indirect
 	github.com/google/uuid v1.6.0 // indirect
@@ -40,5 +38,4 @@ require (
 	golang.org/x/sync v0.22.0 // indirect
 	golang.org/x/sys v0.47.0 // indirect
 	golang.org/x/text v0.41.0 // indirect
-	gopkg.in/go-playground/assert.v1 v1.2.1 // indirect
 )
