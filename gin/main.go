@@ -46,6 +46,16 @@ func main() {
 
 	{
 		api.GET("/books", func(c *gin.Context) {
+			author := c.Query("author")
+			for _, book := range books {
+				if author == book.Author {
+					c.JSON(http.StatusOK, gin.H{
+						"book": book,
+					})
+					return
+				}
+
+			}
 			c.JSON(http.StatusOK, books)
 		})
 
@@ -74,9 +84,14 @@ func main() {
 				c.JSON(http.StatusBadRequest, gin.H{
 					"error": "invalide input",
 				})
+				return
 			}
 			c.JSON(http.StatusCreated, "succefully created")
 			books = append(books, book)
+		})
+
+		api.GET("/old", func(c *gin.Context) {
+			c.Redirect(http.StatusMovedPermanently, "https://www.google.com/")
 		})
 	}
 	log.Print("app is running")
